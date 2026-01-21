@@ -1,0 +1,17 @@
+
+{
+  "name": "axis-crm-backend",
+  "version": "1.0.0",
+  "description": "Backend API para AXIS CRM con PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.3",
+    "pg": "^8.11.3"
+  }
+}

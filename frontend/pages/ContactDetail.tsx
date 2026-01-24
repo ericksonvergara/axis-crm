@@ -3,7 +3,7 @@ import React, { useState, useMemo, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { db } from '../services/dbService';
 import { CHANNELS } from '../constants';
-import { calculateLeadScore } from '../services/geminiService';
+//import { calculateLeadScore } from '../services/geminiService';
 import { useAuth } from '../App';
 import { 
   ChevronLeft, Phone, Mail, MessageSquare, Paperclip, Star, TrendingUp,

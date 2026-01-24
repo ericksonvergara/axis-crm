@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { analyzeDataWithIA } from '../services/geminiService';
+//import { analyzeDataWithIA } from '../services/geminiService';
 import { IAInsight } from '../types';
 import { Sparkles, AlertTriangle, Lightbulb, BarChart3, ChevronDown, ChevronUp } from 'lucide-react';
 
